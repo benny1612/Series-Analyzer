@@ -3,7 +3,6 @@ flag = True
 user_numbers = user_input_validation()
 while flag:
     global user_choice 
-    # להריץ בדיקה על המספר שהוא שלח
     user_choice = int(input(        """------------------------------------------------------------
 Series Analyzer - Menu
 1. Input a new series
